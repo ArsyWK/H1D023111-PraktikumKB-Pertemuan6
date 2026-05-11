@@ -1,0 +1,202 @@
+Masalah XOR dengan Backpropagation
+-----------------------------------
+Input :
+[[ 1  1]
+ [ 1 -1]
+ [-1  1]
+ [-1 -1]]
+Target :
+[[-1]
+ [ 1]
+ [ 1]
+ [-1]]
+
+Bobot awal hidden layer :
+[[0.58977239 0.24461337]
+ [0.29900838 0.14998298]]
+
+Bias awal hidden layer :
+[[0.4174486  0.46352171]]
+
+Bobot awal output layer :
+[[0.52350697]
+ [0.67913025]]
+
+Bias awal output layer :
+[[0.36928409]]
+
+Learning rate : 0.3
+Max Epoch : 1000
+
+---------------------------------------------
+Epoch 1/1000
+------------
+Data ke-1
+----------
+------------ Forward Propagat------------
+Operasi input ke hidden layer:
+[[1.30622938 0.85811806]]
+
+Aktivasi hidden layer:
+[[0.86331823 0.69528678]]
+
+Operasi hidden ke output layer:
+[[1.29342749]]
+
+Aktivasi output layer:
+[[0.86002156]]
+------------ Backward Propagation------------
+Error:
+[[-1.86002156]]
+
+Delta output (d_y):
+[[-0.48428063]]
+
+Error hidden layer (error_h):
+[[-0.25352429 -0.32888962]]
+
+Delta hidden layer (d_h):
+[[-0.06456798 -0.16989658]]
+
+Bobot output layer baru(w_output):
+[[0.39808049]
+ [0.57811607]]
+
+Bias output layer baru(b_output):
+[[0.2239999]]
+
+Bobot hidden layer baru(w_hidden):
+[[0.570402   0.1936444 ]
+ [0.27963799 0.099014  ]]
+
+Bias hidden layer baru(b_hidden):
+[[0.39807821 0.41255274]]
+---------------------------------------------
+Sum Square Error(SSE) epoch ke-1:0.8649200538319994
+Bobot akhir hidden layer:
+[[0.570402   0.1936444 ]
+ [0.27963799 0.099014  ]]
+
+Bias akhir hidden layer:
+[[0.39807821 0.41255274]]
+
+Bobot akhir output layer:
+[[0.39808049]
+ [0.57811607]]
+
+Bias akhir output layer :
+[[0.2239999]]---------------------------------------------
+Epoch 2/1000
+------------
+Data ke-1
+----------
+------------ Forward Propagat------------
+Operasi input ke hidden layer:
+[[1.2481182  0.70521114]]
+
+Aktivasi hidden layer:
+[[0.84775511 0.60766508]]
+
+Operasi hidden ke output layer:
+[[0.91277562]]
+
+Aktivasi output layer:
+[[0.7224618]]
+------------ Backward Propagation------------
+Error:
+[[-1.7224618]]
+
+Delta output (d_y):
+[[-0.82342106]]
+
+Error hidden layer (error_h):
+[[-0.32778785 -0.47603294]]
+
+Delta hidden layer (d_h):
+[[-0.09221042 -0.30025452]]
+
+Bobot output layer baru(w_output):
+[[0.18866266]
+ [0.4280068 ]]
+
+Bias output layer baru(b_output):
+[[-0.02302641]]
+
+Bobot hidden layer baru(w_hidden):
+[[0.54273888 0.10356804]
+ [0.25197486 0.00893765]]
+
+Bias hidden layer baru(b_hidden):
+[[0.37041508 0.32247638]]
+---------------------------------------------
+Sum Square Error(SSE) epoch ke-2:0.7417186611504488
+Bobot akhir hidden layer:
+[[0.54273888 0.10356804]
+ [0.25197486 0.00893765]]
+
+Bias akhir hidden layer:
+[[0.37041508 0.32247638]]
+
+Bobot akhir output layer:
+[[0.18866266]
+ [0.4280068 ]]
+
+Bias akhir output layer :
+[[-0.02302641]]---------------------------------------------
+Epoch 3/1000
+------------
+Data ke-1
+----------
+------------ Forward Propagat------------
+Operasi input ke hidden layer:
+[[1.16512882 0.43498207]]
+
+Aktivasi hidden layer:
+[[0.82270431 0.40947647]]
+
+Operasi hidden ke output layer:
+[[0.30744589]]
+
+Aktivasi output layer:
+[[0.29811175]]
+------------ Backward Propagation------------
+Error:
+[[-1.29811175]]
+
+Delta output (d_y):
+[[-1.18274776]]
+
+Error hidden layer (error_h):
+[[-0.22314034 -0.50622409]]
+
+Delta hidden layer (d_h):
+[[-0.0721095 -0.421345 ]]
+
+Bobot output layer baru(w_output):
+[[-0.10325284]
+ [ 0.28271459]]
+
+Bias output layer baru(b_output):
+[[-0.37785074]]
+
+Bobot hidden layer baru(w_hidden):
+[[ 0.52110602 -0.02283546]
+ [ 0.23034201 -0.11746585]]
+
+Bias hidden layer baru(b_hidden):
+[[0.34878223 0.19607288]]
+---------------------------------------------
+Sum Square Error(SSE) epoch ke-3:0.42127352699106746
+Bobot akhir hidden layer:
+[[ 0.52110602 -0.02283546]
+ [ 0.23034201 -0.11746585]]
+
+Bias akhir hidden layer:
+[[0.34878223 0.19607288]]
+
+Bobot akhir output layer:
+[[-0.10325284]
+ [ 0.28271459]]
+
+Bias akhir output layer :
+[[-0.37785074]]
